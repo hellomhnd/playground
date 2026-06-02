@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Personal Site</title>
+    <meta
+      name="description"
+      content="A narrow, minimal personal website template built with HTML, CSS, and JavaScript."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="site-shell" aria-label="Personal website">
+      <header class="hero">
+        <p class="eyebrow">Hello, I’m</p>
+        <h1>Alex Morgan</h1>
+        <p class="intro">
+          A designer-minded builder making quiet tools, thoughtful interfaces,
+          and notes about the process.
+        </p>
+      </header>
+
+      <nav class="section-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <section id="work" class="content-section">
+        <h2>Work</h2>
+        <ul class="plain-list">
+          <li>
+            <span>Studio Atlas</span>
+            <small>Product systems for small teams</small>
+          </li>
+          <li>
+            <span>Field Notes</span>
+            <small>A compact publishing workflow</small>
+          </li>
+          <li>
+            <span>Calm Desk</span>
+            <small>Minimal planning for focused days</small>
+          </li>
+        </ul>
+      </section>
+
+      <section id="writing" class="content-section">
+        <h2>Writing</h2>
+        <article class="note-card">
+          <time id="today" datetime=""></time>
+          <h3>Start with less</h3>
+          <p>
+            Narrow pages make every word earn its place. They are easier to
+            read, easier to maintain, and harder to overcomplicate.
+          </p>
+        </article>
+      </section>
+
+      <section id="contact" class="content-section">
+        <h2>Contact</h2>
+        <p>
+          For collaborations or simple hellos, write to
+          <a href="mailto:hello@example.com">hello@example.com</a>.
+        </p>
+        <button class="copy-button" type="button" data-email="hello@example.com">
+          Copy email
+        </button>
+        <p class="copy-status" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
